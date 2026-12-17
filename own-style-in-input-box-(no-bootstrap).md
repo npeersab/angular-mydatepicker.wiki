@@ -22,7 +22,7 @@ Input box has an own style and the parent element __div__ have to be __position:
 ```
 
 ```ts
-import {IAngularMyDpOptions, IMyDateModel} from 'angular-mydatepicker';
+import {IAngularMyDpOptions, IMyDateModel} from '@npeersab/angular-mydatepicker';
 // other imports are here...
 
 export class MyTestApp {

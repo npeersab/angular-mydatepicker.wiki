@@ -9,7 +9,7 @@ This example shows on how to initialize date model in date range selection mode.
 ```
 
 ```ts
-import {IAngularMyDpOptions, IMyDateModel} from 'angular-mydatepicker';
+import {IAngularMyDpOptions, IMyDateModel} from '@npeersab/angular-mydatepicker';
 // other imports are here...
 
 export class MyTestApp {

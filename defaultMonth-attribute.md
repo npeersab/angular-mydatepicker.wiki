@@ -10,7 +10,7 @@ Value of the **defaultMonth** attribute can be changed dynamically.
 ```
 
 ```ts
-import {IAngularMyDpOptions, IMyDefaultMonth} from 'angular-mydatepicker';
+import {IAngularMyDpOptions, IMyDefaultMonth} from '@npeersab/angular-mydatepicker';
 
 export class MyApp {
     myDatePickerOptions: IAngularMyDpOptions = {

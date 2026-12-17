@@ -1,4 +1,4 @@
-Test this animation [here](https://kekeh.github.io/angular-mydatepicker/). The animation is added to the date range picker demo.
+Test this animation [here](https://npeersab.github.io/angular-mydatepicker/). The animation is added to the date range picker demo.
 
 ```html
 <input angular-mydatepicker [(ngModel)]="model" [options]="myDatePickerOptions" 
@@ -6,7 +6,7 @@ Test this animation [here](https://kekeh.github.io/angular-mydatepicker/). The a
 ```
 
 ```ts
-import {IAngularMyDpOptions, CalAnimation} from 'angular-mydatepicker';
+import {IAngularMyDpOptions, CalAnimation} from '@npeersab/angular-mydatepicker';
 
 export class MyApp {
     myDatePickerOptions: IAngularMyDpOptions = {

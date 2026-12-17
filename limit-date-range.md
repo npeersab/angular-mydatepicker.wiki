@@ -6,7 +6,7 @@ Limit date range to begin date + 7 days.
 ```
 
 ```ts
-import {AngularMyDatePickerDirective, IAngularMyDpOptions, IMyRangeDateSelection} from 'angular-mydatepicker';
+import {AngularMyDatePickerDirective, IAngularMyDpOptions, IMyRangeDateSelection} from '@npeersab/angular-mydatepicker';
 
 export class MyApp {
   @ViewChild('dp') ngxdp: AngularMyDatePickerDirective;
@@ -80,4 +80,4 @@ export class MyApp {
 }
 ```
 
-![](https://github.com/kekeh/angular-mydatepicker/blob/gh-pages/.images/limitDateRange.gif)
+![](https://raw.githubusercontent.com/npeersab/angular-mydatepicker/gh-pages/.images/limitDateRange.gif)

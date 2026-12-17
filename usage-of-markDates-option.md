@@ -4,7 +4,7 @@
 ```
 
 ```ts
-import {IAngularMyDpOptions} from 'angular-mydatepicker';
+import {IAngularMyDpOptions} from '@npeersab/angular-mydatepicker';
 
 export class MyApp {
 
@@ -71,4 +71,4 @@ export class MyApp {
 }
 ```
 #### Above options on calendar
-![](https://github.com/kekeh/angular-mydatepicker/blob/gh-pages/.images/dateView.png)
+![](https://raw.githubusercontent.com/npeersab/angular-mydatepicker/gh-pages/.images/dateView.png)

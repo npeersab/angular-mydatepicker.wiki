@@ -4,7 +4,7 @@
 ```
 
 ```ts
-import {IAngularMyDpOptions, IMyDateModel} from 'angular-mydatepicker';
+import {IAngularMyDpOptions, IMyDateModel} from '@npeersab/angular-mydatepicker';
 
 export class MyApp {
     myDatePickerOptions: IAngularMyDpOptions = {

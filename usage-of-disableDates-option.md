@@ -1,11 +1,11 @@
-Example below disable dates defined in the **getDisabledStyles()** method. It is also possible to disable dates by a default style. More information is [here](https://github.com/kekeh/angular-mydatepicker#options-attribute). Check the **disableDates** option.
+Example below disable dates defined in the **getDisabledStyles()** method. It is also possible to disable dates by a default style. More information is [here](https://github.com/npeersab/angular-mydatepicker#options-attribute). Check the **disableDates** option.
 ```html
 <input angular-mydatepicker [(ngModel)]="model" [options]="myDatePickerOptions" 
     #dp="angular-mydatepicker">
 ```
 
 ```ts
-import {IAngularMyDpOptions, IMyDisabledDates, IMyDate} from 'angular-mydatepicker';
+import {IAngularMyDpOptions, IMyDisabledDates, IMyDate} from '@npeersab/angular-mydatepicker';
 
 export class MyApp {
 
@@ -79,5 +79,5 @@ export class MyApp {
 }
 ```
 #### Above options on calendar
-![](https://github.com/kekeh/angular-mydatepicker/blob/gh-pages/.images/disableDates.png)
+![](https://raw.githubusercontent.com/npeersab/angular-mydatepicker/gh-pages/.images/disableDates.png)
 

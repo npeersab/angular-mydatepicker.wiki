@@ -21,7 +21,7 @@ Input box click opens the calendar.
 ```
 
 ```ts
-import {IAngularMyDpOptions, IMyDateModel} from 'angular-mydatepicker';
+import {IAngularMyDpOptions, IMyDateModel} from '@npeersab/angular-mydatepicker';
 // other imports are here...
 
 export class MyTestApp {

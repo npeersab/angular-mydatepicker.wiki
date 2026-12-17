@@ -1,17 +1,17 @@
-Put CSS to the __stylesData__ option like below. It is also possible to create a new color theme based on the template below. Change any style defined [here](https://github.com/kekeh/angular-mydatepicker/blob/master/projects/angular-mydatepicker/src/lib/css/angular-mydatepicker.style.css).
+Put CSS to the __stylesData__ option like below. It is also possible to create a new color theme based on the template below. Change any style defined [here](https://github.com/npeersab/angular-mydatepicker/blob/master/projects/angular-mydatepicker/src/lib/css/angular-mydatepicker.style.css).
 
 Color themes:
-* [grey](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(grey))
-* [blue](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(blue))
-* [green](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(green))
-* [red](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(red))
-* [yellow](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(yellow))
-* [dark](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(dark))
+* [grey](https://github.com/npeersab/angular-mydatepicker/wiki/color-theme-(grey))
+* [blue](https://github.com/npeersab/angular-mydatepicker/wiki/color-theme-(blue))
+* [green](https://github.com/npeersab/angular-mydatepicker/wiki/color-theme-(green))
+* [red](https://github.com/npeersab/angular-mydatepicker/wiki/color-theme-(red))
+* [yellow](https://github.com/npeersab/angular-mydatepicker/wiki/color-theme-(yellow))
+* [dark](https://github.com/npeersab/angular-mydatepicker/wiki/color-theme-(dark))
 
 Other
-* [bold styles](https://github.com/kekeh/angular-mydatepicker/wiki/bold-styles)
+* [bold styles](https://github.com/npeersab/angular-mydatepicker/wiki/bold-styles)
 
-Try above color themes [here](https://kekeh.github.io/angular-mydatepicker#options).
+Try above color themes [here](https://npeersab.github.io/angular-mydatepicker#options).
 
 ```html
 <input angular-mydatepicker [(ngModel)]="model" [options]="myDatePickerOptions" 
@@ -19,7 +19,7 @@ Try above color themes [here](https://kekeh.github.io/angular-mydatepicker#optio
 ```
 
 ```ts
-import {IAngularMyDpOptions} from 'angular-mydatepicker';
+import {IAngularMyDpOptions} from '@npeersab/angular-mydatepicker';
 
 export class MyApp {
     myDatePickerOptions: IAngularMyDpOptions = {

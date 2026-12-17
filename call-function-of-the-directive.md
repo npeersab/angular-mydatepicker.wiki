@@ -19,7 +19,7 @@
 ```ts
 import {AngularMyDatePickerDirective, 
         IAngularMyDpOptions, 
-        IMyDateModel, HeaderAction} from 'angular-mydatepicker';
+        IMyDateModel, HeaderAction} from '@npeersab/angular-mydatepicker';
 
 export class MyApp {
     @ViewChild('dp') mydp: AngularMyDatePickerDirective;

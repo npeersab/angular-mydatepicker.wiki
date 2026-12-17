@@ -7,7 +7,7 @@ This example shows on how to use datepicker in __inline__ mode.
 ```
 
 ```ts
-import {IAngularMyDpOptions, IMyDateModel} from 'angular-mydatepicker';
+import {IAngularMyDpOptions, IMyDateModel} from '@npeersab/angular-mydatepicker';
 // other imports are here...
 
 export class MyTestApp {

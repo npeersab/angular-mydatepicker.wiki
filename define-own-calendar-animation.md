@@ -4,7 +4,7 @@
 ```
 
 ```ts
-import {IAngularMyDpOptions, CalAnimation} from 'angular-mydatepicker';
+import {IAngularMyDpOptions, CalAnimation} from '@npeersab/angular-mydatepicker';
 
 export class MyApp {
     myDatePickerOptions: IAngularMyDpOptions = {

@@ -6,7 +6,7 @@ Enable only specific (first, 15th and last) dates of every month.
 ```
 
 ```ts
-import {IAngularMyDpOptions, IMyCalendarViewChanged} from 'angular-mydatepicker';
+import {IAngularMyDpOptions, IMyCalendarViewChanged} from '@npeersab/angular-mydatepicker';
 
 export class MyApp {
     myDatePickerOptions: IAngularMyDpOptions = {

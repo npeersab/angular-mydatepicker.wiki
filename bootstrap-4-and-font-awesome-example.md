@@ -1,6 +1,6 @@
 This example uses __bootstrap 4__ and __font awesome__ but it is possible use component also without them. 
 
-Example is [here](https://kekeh.github.io/angular-mydatepicker/).
+Example is [here](https://npeersab.github.io/angular-mydatepicker/).
 ```html
 <!-- add the following snippet inside your template -->
 <div class="input-group">
@@ -28,7 +28,7 @@ Example is [here](https://kekeh.github.io/angular-mydatepicker/).
 ```
 
 ```ts
-import {IAngularMyDpOptions, IMyDateModel} from 'angular-mydatepicker';
+import {IAngularMyDpOptions, IMyDateModel} from '@npeersab/angular-mydatepicker';
 // other imports are here...
 
 export class MyTestApp {
